@@ -15,3 +15,14 @@ task_registry.register( "go2", LeggedRobot, GO2RoughCfg(), GO2RoughCfgPPO())
 task_registry.register( "h1", H1Robot, H1RoughCfg(), H1RoughCfgPPO())
 task_registry.register( "h1_2", H1_2Robot, H1_2RoughCfg(), H1_2RoughCfgPPO())
 task_registry.register( "g1", G1Robot, G1RoughCfg(), G1RoughCfgPPO())
+
+# Unitree G1 - 29 DOF
+from legged_gym.envs.g1.g1_29dof_config import G1_29DOFRoughCfg, G1_29DOFRoughCfgPPO
+from legged_gym.envs.g1.g1_29dof_env import G1_29DOFRobot
+
+task_registry.register(
+    "g1_29dof",
+    G1_29DOFRobot,
+    G1_29DOFRoughCfg(),
+    G1_29DOFRoughCfgPPO()
+)
